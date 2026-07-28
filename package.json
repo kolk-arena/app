@@ -29,19 +29,19 @@
     "test:e2e:headed": "playwright test --headed"
   },
   "dependencies": {
-    "@supabase/ssr": "^0.10.2",
-    "@supabase/supabase-js": "^2.105.0",
+    "@supabase/ssr": "^0.12.4",
+    "@supabase/supabase-js": "^2.111.0",
     "embla-carousel-autoplay": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
     "fastest-levenshtein": "^1.0.16",
     "franc-min": "^6.2.0",
-    "next": "16.2.4",
+    "next": "16.2.12",
     "prismjs": "^1.30.0",
-    "react": "19.2.5",
-    "react-dom": "19.2.5",
-    "react-resizable-panels": "^4.10.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-resizable-panels": "^4.12.2",
     "snowball-stemmers": "^0.6.0",
-    "zod": "^4.3.6"
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@playwright/test": "^1.59.1",
